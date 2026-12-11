@@ -1,60 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Montserrat', sans-serif;
-  background-color: #303030;
-  color: #ffffff;
-}
-
-h2,
-h3,
-button {
-  font-family: 'Oswald', sans-serif;
-}@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
-
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-body {
-  font-family: 'Montserrat', sans-serif;
-  background-color: #303030;
-  color: #ffffff;
-}
-
-h2,
-h3,
-button {
-  font-family: 'Oswald', sans-serif;
-}
-
-.site-header {
-  background-color: #303030;
-  padding: 15px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.logo-img {
-  height: 40px;
-  width: auto;
-  display: block;
-}
-
-.search-icon {
-  height: 24px;
-  width: auto;
-  display: block;
-}@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
+ @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap');
 
 * {
   margin: 0;
@@ -134,4 +78,61 @@ button {
   font-weight: 600;
   text-decoration: none;
   letter-spacing: 1px;
+}
+
+.dance-tour {
+  background-color: #ff6309;
+  color: #ffffff;
+  padding: 60px 20px;
+}
+
+.tour-header {
+  text-align: center;
+}
+
+.tour-header h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.tour-header p {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.cards-container {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.tour-card {
+  width: 300px;
+}
+
+.tour-card img {
+  width: 100%;
+  display: block;
+}
+
+.card-info {
+  background-color: #303030;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+.card-info h3 {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.card-info p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #e0e0e0;
 }
